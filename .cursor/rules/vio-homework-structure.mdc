@@ -1,0 +1,20 @@
+---
+description: Standard homework folder and document split
+alwaysApply: true
+---
+
+# Homework Structure Standard
+
+For each chapter homework, follow this default layout:
+
+- `hw/README.md`: assignment description only.
+- `hw/Solution.md`: completed answers only.
+- `hw/codes/`: implementation code and build config.
+- `hw/scripts/`: runnable helper scripts.
+- `hw/results/`: runtime logs and numeric outputs.
+- `hw/figures/`: generated charts/plots.
+
+Enforcement:
+- Do not mix final answers into `hw/README.md`.
+- Put command snippets and reproduction steps in `Solution.md`.
+- Keep references between README and Solution explicit.

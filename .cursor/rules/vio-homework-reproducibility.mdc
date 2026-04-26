@@ -1,0 +1,21 @@
+---
+description: Reproducible homework execution and verification workflow
+alwaysApply: true
+---
+
+# Homework Reproducibility Workflow
+
+When completing homework with code:
+
+- Provide one command/script that builds and runs end-to-end.
+- Save machine-generated artifacts under `hw/results/` and `hw/figures/`.
+- Capture key metrics from actual runs, not guessed values.
+- Include at least one concise key-code excerpt in `Solution.md`.
+- Run a sanity check after edits (build or script execution).
+
+If environment dependencies are missing:
+- Add a fallback path (e.g., dependency-free SVG plot script).
+- Document both preferred and fallback commands.
+
+Language constraint:
+- Code comments, logs, and print messages must be in English.

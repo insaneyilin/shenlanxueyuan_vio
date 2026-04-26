@@ -1,0 +1,28 @@
+---
+description: C++ homework code quality and CMake workflow conventions
+alwaysApply: true
+---
+
+# C++ Homework CMake Conventions
+
+When a homework task includes C++ code:
+
+- Improve code structure before or while implementing missing logic.
+- Prefer small focused functions over one long `main`.
+- Use clear naming and constants for dimensions, camera parameters, and counts.
+- Keep code deterministic for verification (fixed seed) unless randomness is explicitly required.
+- Keep block-matrix assembly explicit; preserve symmetry-related updates when required by theory.
+
+Build and run workflow:
+
+- Use CMake as the default build system.
+- Add `hw/codes/CMakeLists.txt` for each C++ homework module.
+- Add a one-click script in `hw/scripts/` that performs configure, build, and run.
+- Do not use ad-hoc `g++` commands as final submission workflow; keep them as temporary debug-only steps.
+- Even if temporary debug compile commands are used, `Solution.md` must present CMake-based reproduction commands.
+- Save runtime logs and key numeric outputs to `hw/results/`.
+- In `hw/Solution.md`, report exact commands and outputs from real runs.
+
+Language:
+
+- Keep code comments, logs, and print messages in English.

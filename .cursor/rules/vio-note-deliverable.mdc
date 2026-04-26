@@ -1,0 +1,22 @@
+---
+description: Standard chapter note deliverable for this VIO project
+alwaysApply: true
+---
+
+# Chapter Deliverable Template
+
+For each chapter note, include all sections below:
+
+1. Learning goals
+2. Where this chapter fits in the VIO pipeline
+3. Key algorithms and intuition
+4. Design motivations and assumptions
+5. Practical challenges and failure cases
+6. Simple examples (equation sketch and/or compact code)
+7. Chapter recap and follow-up questions
+
+Quality bar:
+- Clear, plain Chinese writing for note text.
+- Code comments/log/print strings in English only.
+- Avoid unexplained notation jumps.
+- Prefer compact, testable examples over long pseudocode.

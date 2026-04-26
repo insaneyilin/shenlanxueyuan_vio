@@ -1,0 +1,9 @@
+group,param,configured,estimated
+group1,gyro_bias_sigma,0.00005,0.00109
+group1,acc_bias_sigma,0.0005,0.00300
+group1,gyro_noise_sigma,0.015,0.02350
+group1,acc_noise_sigma,0.019,0.03000
+group2,gyro_bias_sigma,0.00009,0.00206
+group2,acc_bias_sigma,0.0009,0.006597
+group2,gyro_noise_sigma,0.020,0.03125
+group2,acc_noise_sigma,0.029,0.04606

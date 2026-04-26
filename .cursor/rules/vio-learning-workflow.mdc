@@ -1,0 +1,16 @@
+---
+description: Workflow for organizing VIO course materials
+alwaysApply: true
+---
+
+# VIO Learning Workflow
+
+Use this workflow whenever working on chapter notes or scanned source materials.
+
+- Start from the original material structure, then improve readability.
+- Fix obvious OCR artifacts (garbled terms, broken formulas, missing punctuation).
+- Keep technical terms consistent across chapters.
+- Explain each topic from "problem -> idea -> method -> limitation".
+- Prioritize intuition and engineering relevance over exhaustive derivations.
+- Explicitly mark uncertain restored content with assumptions.
+- If material appears outdated, add a short "modern context" note.
